@@ -1,0 +1,15 @@
+#Event invitation builder strictly with variables, input, print, and strings.
+EVENT_NAME= input("Enter the event name: ")
+DATE= input("Enter the date: ")
+TIME= input("Enter the time: ")
+LOCATION= input("Enter the location: ")
+HOST= input("Enter the host: ")
+
+print("You're Invited!")
+print("------------------------")
+print("Event: " + EVENT_NAME)
+print("Date: " + DATE)  
+print("Time: " + TIME)
+print("Location: " + LOCATION)
+print("Host: " + HOST)
+print("------------------------")
